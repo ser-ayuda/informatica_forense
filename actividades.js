@@ -1,5 +1,12 @@
 const ACTIVIDADES = [
   {
+    titulo: "Ciberseguridad tests",
+    descripcion: "Test de práctica con pistas, explicaciones, selección por modulo...",
+    url: "test-ciber/index.html",
+    textoBoton: "Abrir test de repaso ciber",
+    etiqueta: "Repaso general ciber"
+  },
+  {
     titulo: "Repaso general: 30 preguntas",
     descripcion: "Test de práctica con pistas, explicaciones, selección por unidad, modo simulacro y revisión de errores.",
     url: "test-repaso/index.html",
